@@ -98,7 +98,7 @@
     <p>Nar ships with no crash reporter. There is no Firebase Crashlytics, no Sentry, no Bugsnag, no equivalent service. If the app crashes, no trace is sent anywhere — we simply have no visibility into production crashes by design. We accept that trade-off because every alternative we evaluated required some inbound stream of identifier-tagged data, and the privacy posture matters more than the diagnostic convenience.</p>
 
     <h2>7. The on-device ML model</h2>
-    <p>Nar ships with a small temporal encoder (~69,000 parameters) that runs in CoreML on your iPhone. It was trained on the public LifeSnaps dataset (Pierris et al., Nature Scientific Data, 2022) before shipping, and is frozen — it does not learn from your data, send your data anywhere, or transmit predictions externally.</p>
+    <p>Nar ships with a small temporal encoder (~69,000 parameters) that runs in CoreML on your iPhone. The model does not train on your data or transmit its predictions. LifeSnaps is a public wearable research dataset described by <a href="https://doi.org/10.1038/s41597-022-01764-x">Yfantidou et al. (2022), <em>Scientific Data</em></a>. Its published size is not a measure of Nar’s training or validation.</p>
 
     <h2>8. Personal baselines</h2>
     <p>Over time the app computes your personal baselines (your typical HRV, your typical cycle of skin temperature, your normal sleep patterns) so its readings get sharper. These baselines live in app storage on your device, encrypted by iOS Data Protection, and are removed when you delete the app or reset your data from Settings.</p>

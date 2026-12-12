@@ -34,19 +34,11 @@ A domain produces a reading only when at least three signals converge. Single-si
 
 ---
 
-## What Nar predicts
+## What Nar reads
 
-### Musculoskeletal pain and tension (validated)
+### Activity and recovery
 
-Nar detects a **12–24 hour lead pattern** combining:
-
-- High sedentary time (≥ 8 hours) on the prior day
-- Already-suppressed HRV (below personal SD baseline)
-- Sudden activity contrast the next day (a 3× or greater step-count jump on deconditioned muscles)
-
-The onset marker is an intra-hour heart-rate spike of approximately +23 bpm above the woman's resting average. After pain onset, Nar observes a recovery cascade: HRV ceiling collapses over three nights, deep sleep drops by approximately 36 minutes, REM by approximately 24 minutes, and skin temperature swings cold (vasoconstriction).
-
-This pattern was validated against the founder's own Oura data.
+Nar highlights patterns in activity, heart-rate variability, and recovery that may help you reflect on muscle tension or discomfort. These readings are not a validated forecast of when pain will start or a diagnosis.
 
 ### Cycle-phase physiology
 
@@ -77,7 +69,7 @@ Six lenses adjust how every signal is interpreted:
 
 ### Machine learning
 
-A CoreML temporal encoder with approximately 69,000 parameters, trained on **71 million days** of real women's physiology from the **LifeSnaps** public research dataset. The model runs entirely on-device. There is no inference call to a server.
+A CoreML temporal encoder runs on the iPhone. There is no inference call to a server.
 
 ### Five-level scoring
 
@@ -87,10 +79,10 @@ Each domain reads one of five levels: Critical, Concerning, Stable, Aligned, Rea
 
 ## Privacy
 
-- **100% on-device.** No servers, no telemetry, no analytics SDK.
+- **On-device health readings.** Health readings are processed on your iPhone.
 - Crashes are captured via Apple MetricKit and stored locally only.
 - Revenue and user-count data come from App Store Connect.
-- The only outbound network call is the optional Oura API pull, which the user opts into.
+- Connected services such as Oura are optional. The [privacy policy](https://narwomenshealth.com/privacy.html) explains which services connect and what data they use.
 - GDPR-aligned by architecture, not by exemption.
 - Wellness app, not a medical device. SaMD (Software as a Medical Device) is a multi-year roadmap optionality, not the v1 posture.
 

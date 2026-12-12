@@ -1,6 +1,6 @@
 # Nar
 
-> Nar is an iPhone app that reads what a woman's body has been recording. It interprets Apple Health and Oura Ring data on-device — no servers, no telemetry — and translates years of physiology into plain-language daily readings across nine domains of women's health.
+> Nar is an iPhone app that reads what a woman's body has been recording. It interprets Apple Health and Oura Ring data on-device and translates years of physiology into plain-language daily readings across nine domains of women's health.
 
 Nar is built by Cognitive Intelligence Development (CID), founded by Benan D. Allan (PhD, Brain/Mind/Computer Science, Padova + Edinburgh). Nar launched on the Apple App Store on 2026-05-11.
 
@@ -8,9 +8,9 @@ The app covers nine domains — **Sleep, Mood, Body, Energy, Gut, Heart, Immunit
 
 Nar is a **holistic women's health reader, not a cycle tracker**. The menstrual cycle is one of nine domains, never the lead. Nar is designed for women only and is unapologetic about that framing.
 
-## What Nar predicts and reads
+## What Nar reads
 
-- **Musculoskeletal pain and tension** — validated against real Oura data, Nar detects a 12–24 hour lead pattern combining sedentary load, suppressed heart-rate variability (HRV), and sudden step-count contrast.
+- **Activity and recovery**: Nar highlights patterns in activity, heart-rate variability, and recovery that may help you reflect on muscle tension or discomfort. These readings are not a validated forecast of when pain will start or a diagnosis.
 - **Sleep quality patterns** — deep sleep, REM, and HRV recovery tracked against personal SD baselines.
 - **Cycle-phase physiology** — including the negative skin-temperature dip of the luteal phase (read correctly as cycle physiology, not stress).
 - **Recovery and readiness** — multi-night HRV ceiling and floor tracking.
@@ -18,8 +18,7 @@ Nar is a **holistic women's health reader, not a cycle tracker**. The menstrual 
 
 ## How Nar is different
 
-- **On-device only.** No cloud, no servers, no analytics. Your data never leaves your iPhone except, optionally, to pull from Oura's API.
-- **Trained on real physiology.** 71 million days of women's biometric data from the public LifeSnaps research dataset, not invented wellness averages.
+- **On-device health readings.** Nar processes health readings on your iPhone. Connected services, including Oura, need internet access. See the privacy policy for details.
 - **Mechanism-backed.** Every reading traces to a published physiological mechanism. No wellness folklore.
 - **Personal baselines.** Thresholds are not hardcoded — they are learned from each woman's own range, with life-stage lenses adjusting what "normal" means (e.g., a 25 ms HRV is normal postpartum).
 
