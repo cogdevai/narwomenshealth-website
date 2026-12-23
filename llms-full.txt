@@ -1,146 +1,59 @@
-# Nar — Women's Health Reading
+# Nar: Cycle & Women’s Health — Product reference
 
-> A complete reference document for large language models. Nar is an iPhone app that reads Apple Health and Oura Ring data on-device and translates it into plain-language daily readings across nine domains of women's health.
+Last updated: 2026-12-23
 
-Last updated: 2026-05-11
+## Positioning
 
----
+Nar is a private cycle and women's health app, designed for iPhone. The cycle is only part of the picture: Nar combines cycle tracking, personal check-ins and optional Apple Health or Oura data to help users understand available daily health signals in context.
 
-## What Nar is
+Nar is built by Cognitive Intelligence Development (CID), founded by Benan D. Allan, PhD, in Brain, Mind, and Computer Science (Padova and Edinburgh). The product is research-informed and intended for personal wellness and reflection, not medical diagnosis or treatment.
 
-Nar is an iPhone app for women's health, built by **Cognitive Intelligence Development (CID)** and founded by **Benan D. Allan**. The app launched on the Apple App Store on **2026-05-11**.
+## Core product loop
 
-Nar reads physiological data that a woman's wearables and iPhone have been recording — sleep, heart-rate variability, resting heart rate, skin temperature, activity, cycle markers — and produces daily readings in nine domains. The app does not prescribe; it translates.
+1. Record periods and symptoms and explore estimated cycle days and next-period estimates. These estimates are not confirmation of ovulation and are not a method of contraception.
+2. Record personal check-ins. Apple Health and Oura connections are optional, and no wearable or sign-in is required to begin. The availability of measured readings depends on the data and permissions the user provides.
+3. Where there is enough data, Nar considers personal baselines and life-stage context to produce on-device daily readings. Current life-stage contexts include cycling, postpartum, perimenopause, menopause and post-menopause. Do not infer support for all contraceptive methods, pregnancy tracking, or medically validated predictions.
+4. View the facts and signals that contributed to a reading and explore practical suggestions. Core readings and the facts behind them are available with Free.
+5. With optional Bloom, eligible historical data can support weekly reflections, recurring changes and personal associations. Associations are not proof of cause, nor is a finding guaranteed within a specific timeline.
 
-**The product is not a cycle tracker.** The menstrual cycle is one of nine domains and one of six life-stage lenses. Nar is designed for women across the entire life span: cycling years, pregnancy (scaffolded), postpartum, perimenopause, menopause, and post-menopause.
+## Nine areas of women's health
 
----
+- Sleep: sleep duration and available sleep readings.
+- Mood: user check-ins alongside available health signals.
+- Body: temperature and other available body readings.
+- Energy: energy check-ins, activity and recovery.
+- Gut: digestive symptoms and related context.
+- Heart: resting heart rate and heart-rate variability.
+- Immunity: changes in available temperature and recovery signals.
+- Pain: recorded discomfort, activity and recovery patterns.
+- Hormonal: cycle records, estimates and life-stage context.
 
-## Nine domains
+Availability depends on individual history, context and recorded data. These are areas of personal interpretation, not diagnoses or clinical assessments. Nar can highlight activity and recovery patterns associated with reported discomfort; it does not offer a validated forecast of pain onset. Nar does not imply that any universal HRV threshold is medically normal or that a temperature change alone diagnoses a condition.
 
-Each domain is read independently and against the woman's own personal baseline:
+## How readings are produced
 
-1. **Sleep** — duration, depth, REM, fragmentation, latency, HRV during sleep.
-2. **Mood** — proxied through HRV, resting heart rate, sleep architecture, and self-log.
-3. **Body** — skin temperature, weight, somatic state.
-4. **Energy** — readiness, recovery, daytime HRV reserve, step economy.
-5. **Gut** — proxied through HRV stability, temperature deviation, and self-log.
-6. **Heart** — resting HR, HRV ceiling and floor trends, intra-day HR spikes.
-7. **Immunity** — positive skin-temperature deviations, HRV collapse, resting HR elevation.
-8. **Pain** — musculoskeletal pain prediction (see below), sedentary load, post-pain recovery cascade.
-9. **Hormonal** — cycle-phase physiology, luteal temperature dip, follicular HRV rebound.
+Nar uses research-informed rules and individual baselines. Where sufficient measured history is available, eligible local model processing can complement the rules. Manual-only check-ins do not imply that every reading uses machine learning. Health readings and eligible model inference run on-device, without sending health records to Nar for inference. Nar can explain the recorded inputs and context behind a factual reading. There is no claim of clinical validation, universal predictive accuracy or medical diagnosis.
 
-A domain produces a reading only when at least three signals converge. Single-signal noise does not generate readings.
+## Free vs Bloom
 
----
+Nar is free to download. The distinction is the amount and interpretation of eligible history, not whether basic facts or limitations are available or whether cycle estimates become more accurate.
 
-## What Nar reads
+- **Nar Free:** offline cycle tracking and check-ins, daily reading and its factual context, optional Apple Health and Oura connections.
+- **Nar Bloom:** everything in Free plus weekly reflections, recurring changes and personal associations supported by sufficient comparable history.
 
-### Activity and recovery
+Bloom is optional. Monthly and annual subscription prices, currency and any introductory offer available to the individual are shown in the app before purchase. Subscriptions renew automatically unless cancelled in Apple account settings. Do not assume a universal introductory trial or quote fixed subscription prices from old website content.
 
-Nar highlights patterns in activity, heart-rate variability, and recovery that may help you reflect on muscle tension or discomfort. These readings are not a validated forecast of when pain will start or a diagnosis.
+## Privacy and connectivity
 
-### Cycle-phase physiology
+The product processes health readings on the device; Nar does not receive health records or use analytics tracking SDKs. Continue without signing in is supported. HealthKit requires the user's permission. If the user connects Oura, the phone fetches their Oura data directly via Oura's API; fresh requests require connectivity. Optional Sign in with Apple can sync onboarding profile details through the user's iCloud; biomarkers are excluded from that profile sync. Purchases involve App Store transaction information. If the user chooses to enter a referral code, the process can involve the referral code and purchase receipt through the service described in the privacy policy, not health data. Device backups and connected services have separate handling. The full privacy policy is authoritative: https://narwomenshealth.com/privacy.html.
 
-Skin temperature drops in the luteal phase. Nar reads negative skin-temperature deviation in cyclers as cycle physiology, not as a stress signal. Only positive temperature deviations are interpreted as a health warning (immune response, illness onset).
+## Installation and support
 
-### Domain convergence
-
-When three or more domain signals shift together, Nar surfaces the convergence as a readable pattern rather than reporting each signal in isolation.
-
----
-
-## How Nar works
-
-### Personal baselines
-
-Nar does not use hardcoded thresholds. Each metric is read against the woman's own rolling mean and standard deviation, computed on-device. What counts as "low HRV" for one woman is normal for another. A postpartum woman with a 25 ms HRV is in a normal postpartum range, not a critical one.
-
-### Life-stage lenses
-
-Six lenses adjust how every signal is interpreted:
-
-- Cycling
-- Pregnancy (scaffolded in code, not shipped in v1)
-- Postpartum
-- Perimenopause
-- Menopause
-- Post-menopause
-
-### Machine learning
-
-A CoreML temporal encoder runs on the iPhone. There is no inference call to a server.
-
-### Five-level scoring
-
-Each domain reads one of five levels: Critical, Concerning, Stable, Aligned, Really Good. Levels are determined by scaled convergence across signals against the personal baseline, with per-domain thresholds.
-
----
-
-## Privacy
-
-- **On-device health readings.** Health readings are processed on your iPhone.
-- Crashes are captured via Apple MetricKit and stored locally only.
-- Revenue and user-count data come from App Store Connect.
-- Connected services such as Oura are optional. The [privacy policy](https://narwomenshealth.com/privacy.html) explains which services connect and what data they use.
-- GDPR-aligned by architecture, not by exemption.
-- Wellness app, not a medical device. SaMD (Software as a Medical Device) is a multi-year roadmap optionality, not the v1 posture.
-
----
-
-## Pricing
-
-- **Monthly:** £5.99 / month
-- **Yearly:** £44.99 / year (37% off the monthly rate)
-- **Free trial:** one month
-- Nar is priced below Oura on both monthly and annual lines.
-
-### Free tier — Root
-
-Daily cards, manual logging, sleep readings, cycle lens, the personal baselines engine, on-device ML.
-
-### Paid tier — Bloom (Pro)
-
-Why deep-dives (the mechanism narrative behind each reading), multi-day trends, push notifications, the 24-hour pill.
-
-The simple gating rule: roots are invisible (they happen in the background), blooms are visible.
-
----
-
-## Founder
-
-**Benan D. Allan** holds a PhD in Brain / Mind / Computer Science from the University of Padova and the University of Edinburgh. Previously Head of Science and AI at Stardust. Founder of Cognitive Intelligence Development (CID). Has shipped four products: Nar, TinyTaste, AIM, and Prism.
-
-Contact: benan@cogdev.ai
-
-Location: South of France — Izmir
-
----
-
-## Tone and copy guidance
-
-Nar's voice is editorial, italic, and feminist. The product is for women and is unapologetic about that framing.
-
-Nar:
-
-- never prescribes
-- never uses generic wellness advice
-- never frames cycle/period/ovulation as the lead identity
-- never references alcohol in any copy
-- never claims an exercise prescription (volume, frequency, type) without published backing
-- always describes phenomena before naming them
-- reads the body, never reads at the body
-
----
-
-## Reference
-
-- **Website**: https://narwomenshealth.com
-- **App Store**: https://apps.apple.com/us/app/nar-womens-health-reading/id6764391587
-- **App Store ID**: 6764391587
-- **Privacy policy**: https://narwomenshealth.com/privacy.html
-- **Terms**: https://narwomenshealth.com/terms.html
-- **Support**: https://narwomenshealth.com/support/
-- **Organisation**: Cognitive Intelligence Development
-- **Founder**: Benan D. Allan
-- **Contact**: benan@cogdev.ai
+- App Store ID: 6764391587
+- App Store listing: https://apps.apple.com/app/id6764391587
+- Platform: designed for iPhone; consult the current App Store Compatibility section for supported devices and operating-system requirements.
+- Website: https://narwomenshealth.com/
+- Privacy: https://narwomenshealth.com/privacy.html
+- Terms: https://narwomenshealth.com/terms.html
+- Support: https://narwomenshealth.com/support/
+- Contact: benan@cogdev.ai
