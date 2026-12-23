@@ -1,49 +1,32 @@
-# Nar
+# Nar: Cycle & Women’s Health
 
-> Nar is an iPhone app that reads what a woman's body has been recording. It interprets Apple Health and Oura Ring data on-device and translates years of physiology into plain-language daily readings across nine domains of women's health.
+> Nar is a cycle and women's health app for iPhone. Track your cycle privately, bring together check-ins and optional Apple Health or Oura readings, and understand what shapes your day. Core cycle tracking and readings work offline with locally available data.
 
-Nar is built by Cognitive Intelligence Development (CID), founded by Benan D. Allan (PhD, Brain/Mind/Computer Science, Padova + Edinburgh). Nar launched on the Apple App Store on 2026-05-11.
+Nar is built by Cognitive Intelligence Development (CID), founded by Benan D. Allan, PhD (Brain, Mind, and Computer Science, Padova and Edinburgh).
 
-The app covers nine domains — **Sleep, Mood, Body, Energy, Gut, Heart, Immunity, Pain, Hormonal** — and reads each one through the woman's own personal baselines, not population averages. The scoring engine is standard-deviation based and life-stage aware, with separate lenses for cycling, postpartum, perimenopause, menopause, and post-menopause.
+## What Nar does
 
-Nar is a **holistic women's health reader, not a cycle tracker**. The menstrual cycle is one of nine domains, never the lead. Nar is designed for women only and is unapologetic about that framing.
+- Offline cycle tracking: record periods and symptoms; view estimated cycle days and next-period estimates.
+- Optional connected readings from Apple Health and Oura alongside personal check-ins. A wearable is not required to start.
+- Daily interpretations across sleep, mood, body, energy, gut, heart, immunity, pain and hormonal context, when supported by the available data.
+- Research-informed readings contextualised using personal baselines and life stage, including cycling, postpartum, perimenopause and beyond.
+- Explanations of the facts and signals behind the daily reading and practical suggestions. Estimates and associations are not medical diagnoses or confirmation of ovulation; do not use cycle estimates as contraception.
 
-## What Nar reads
+## Free and Bloom
 
-- **Activity and recovery**: Nar highlights patterns in activity, heart-rate variability, and recovery that may help you reflect on muscle tension or discomfort. These readings are not a validated forecast of when pain will start or a diagnosis.
-- **Sleep quality patterns** — deep sleep, REM, and HRV recovery tracked against personal SD baselines.
-- **Cycle-phase physiology** — including the negative skin-temperature dip of the luteal phase (read correctly as cycle physiology, not stress).
-- **Recovery and readiness** — multi-night HRV ceiling and floor tracking.
-- **Domain convergence** — when three or more signals shift together, Nar surfaces the underlying pattern.
+Nar is free to download. Free includes cycle tracking, check-ins, the daily reading and the facts behind it. Optional Nar Bloom adds weekly reflections, recurring changes and personal associations when there is enough comparable history. Monthly and annual subscription prices and eligible offers are displayed in the app before purchase. No universal trial or fixed international price is promised.
 
-## How Nar is different
+## Privacy and offline use
 
-- **On-device health readings.** Nar processes health readings on your iPhone. Connected services, including Oura, need internet access. See the privacy policy for details.
-- **Mechanism-backed.** Every reading traces to a published physiological mechanism. No wellness folklore.
-- **Personal baselines.** Thresholds are not hardcoded — they are learned from each woman's own range, with life-stage lenses adjusting what "normal" means (e.g., a 25 ms HRV is normal postpartum).
-
-## Pricing
-
-- £5.99 / month, or £44.99 / year (37% off monthly).
-- One-month free trial.
-- Free tier (Root): daily cards, logging, sleep, cycle lens, baselines engine, on-device ML.
-- Paid tier (Bloom / Pro): Why deep-dives, multi-day trends, push notifications, the 24-hour pill.
+Nar processes health readings on the device and does not receive health records. Users may continue without signing in. Apple Health access and Oura connections are optional. Fetching new Oura data, optional Apple sign-in and iCloud profile sync, purchases and referral codes can involve internet connections. See the privacy policy for details. Nar does not use analytics tracking SDKs.
 
 ## Pages
 
-- [Home](https://narwomenshealth.com/): editorial overview, founder note, pillars, App Store link.
-- [Privacy policy](https://narwomenshealth.com/privacy.html): full GDPR-aligned policy.
-- [Terms of service](https://narwomenshealth.com/terms.html).
-- [Support](https://narwomenshealth.com/support/): contact and help.
+- [Home](https://narwomenshealth.com/): product overview, actual app screens, Free and Bloom, founder and FAQ.
+- [Complete reference](https://narwomenshealth.com/llms-full.txt): current feature and privacy context.
+- [Privacy policy](https://narwomenshealth.com/privacy.html).
+- [Terms](https://narwomenshealth.com/terms.html).
+- [Support](https://narwomenshealth.com/support/).
+- [App Store listing](https://apps.apple.com/app/id6764391587): current device and OS compatibility, prices and availability.
 
-## App Store
-
-- **App Store URL**: https://apps.apple.com/us/app/nar-womens-health-reading/id6764391587
-- **App Store ID**: 6764391587
-- **Platform**: iPhone, iOS 26+
-
-## Contact
-
-- Email: benan@cogdev.ai
-- Location: South of France / Izmir
-- Organisation: Cognitive Intelligence Development
+App Store ID: 6764391587. Contact: benan@cogdev.ai.
